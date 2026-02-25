@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Seat.cs" />
+    <File Path="Ticket.cs" />
+    <File Path="TicketType.cs" />
+    <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  </Folder>
+</Solution>
